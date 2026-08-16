@@ -1,0 +1,11 @@
+import google.generativeai as genai
+
+genai.configure(api_key="YOUR_API_KEY_HERE")
+
+model = genai.GenerativeModel("gemini-2.5-flash")
+
+response = model.generate_content(
+    "Give advice for rice farming."
+)
+
+print(response.text)
